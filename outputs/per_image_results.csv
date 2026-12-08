@@ -1,0 +1,37 @@
+model,image,time_ms,n_objects,mean_conf,max_conf,objects
+YOLOv8n,basketball.png,91.1,2,0.832,0.898,person x2
+YOLOv8n,beagles.jpg,74.1,3,0.837,0.933,"dog x2, person x1"
+YOLOv8n,bus.jpg,87.2,6,0.677,0.871,"person x4, bus x1, stop sign x1"
+YOLOv8n,dog.jpg,82.1,4,0.709,0.908,"dog x1, bicycle x1, car x1, truck x1"
+YOLOv8n,eagle.jpg,83.8,1,0.903,0.903,bird x1
+YOLOv8n,giraffe.jpg,113.1,2,0.902,0.915,"zebra x1, giraffe x1"
+YOLOv8n,home.jpg,72.2,7,0.384,0.501,kite x7
+YOLOv8n,horses.jpg,61.6,5,0.688,0.901,horse x5
+YOLOv8n,kite.jpg,100.9,13,0.55,0.894,"person x8, kite x5"
+YOLOv8n,messi5.jpg,71.5,8,0.52,0.95,"person x7, sports ball x1"
+YOLOv8n,person.jpg,78.3,3,0.906,0.923,"person x1, horse x1, dog x1"
+YOLOv8n,zidane.jpg,70.3,3,0.656,0.806,"person x2, tie x1"
+YOLO11n,basketball.png,78.6,2,0.845,0.899,person x2
+YOLO11n,beagles.jpg,69.5,3,0.856,0.929,"dog x2, person x1"
+YOLO11n,bus.jpg,82.7,5,0.85,0.939,"person x4, bus x1"
+YOLO11n,dog.jpg,75.9,4,0.698,0.921,"dog x1, bicycle x1, truck x1, car x1"
+YOLO11n,eagle.jpg,71.3,1,0.935,0.935,bird x1
+YOLO11n,giraffe.jpg,100.9,2,0.894,0.904,"giraffe x1, zebra x1"
+YOLO11n,home.jpg,74.9,7,0.366,0.455,bird x7
+YOLO11n,horses.jpg,71.4,5,0.777,0.929,horse x5
+YOLO11n,kite.jpg,87.7,13,0.581,0.88,"person x7, kite x6"
+YOLO11n,messi5.jpg,65.0,7,0.542,0.915,"person x6, sports ball x1"
+YOLO11n,person.jpg,70.3,3,0.912,0.928,"horse x1, person x1, dog x1"
+YOLO11n,zidane.jpg,61.7,3,0.683,0.84,"person x2, tie x1"
+RT-DETR-L,basketball.png,993.2,7,0.555,0.968,"chair x3, person x2, sports ball x1, remote x1"
+RT-DETR-L,beagles.jpg,1024.7,9,0.547,0.971,"dog x4, person x3, chair x1, cat x1"
+RT-DETR-L,bus.jpg,886.4,7,0.742,0.953,"person x4, bus x1, tie x1, stop sign x1"
+RT-DETR-L,dog.jpg,784.4,8,0.546,0.963,"bicycle x1, dog x1, truck x1, car x1, motorcycle x1, potted plant x1, cup x1, parking meter x1"
+RT-DETR-L,eagle.jpg,997.5,1,0.963,0.963,bird x1
+RT-DETR-L,giraffe.jpg,1000.0,2,0.95,0.97,"giraffe x1, zebra x1"
+RT-DETR-L,home.jpg,1037.8,15,0.613,0.815,bird x15
+RT-DETR-L,horses.jpg,1027.8,8,0.698,0.961,horse x8
+RT-DETR-L,kite.jpg,1010.4,21,0.719,0.94,"person x13, kite x8"
+RT-DETR-L,messi5.jpg,973.5,22,0.44,0.963,"person x21, sports ball x1"
+RT-DETR-L,person.jpg,1016.6,3,0.949,0.961,"horse x1, person x1, dog x1"
+RT-DETR-L,zidane.jpg,988.5,4,0.902,0.945,"person x2, tie x2"
