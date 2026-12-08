@@ -1,0 +1,11 @@
+# Images are not committed (see README for what to use)
+images/
+# Annotated output images
+outputs/*.jpg
+outputs/*.png
+# Downloaded model weights and cascade file
+*.pt
+haarcascade_*.xml
+.ipynb_checkpoints/
+__pycache__/
+runs/
